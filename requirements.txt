@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+crewai
+langgraph
+langchain-groq
+python-dotenv
+pydantic
+pydantic-settings
+qdrant-client
+sentence-transformers
+PyGithub
